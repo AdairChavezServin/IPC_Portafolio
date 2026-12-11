@@ -4,7 +4,7 @@ Modelo que clasifica los rendimientos diarios del IPC de la Bolsa Mexicana de Va
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/[tu-usuario]/[tu-repositorio]/blob/main/ProyectoIPC.ipynb)
 
-> Proyecto 2 de 3 de mi portafolio de ciencia de datos. Perfil: [enlace a tu perfil de GitHub]
+> Proyecto 3 de 3 de mi portafolio de ciencia de datos.
 
 ## Resumen ejecutivo
 
