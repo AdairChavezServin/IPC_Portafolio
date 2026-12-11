@@ -58,7 +58,7 @@ El error porcentual del precio fue de 2.33%.
 
 ## Documento teórico
 
-La justificación, el marco teórico (cadenas de Markov, Monte Carlo, generadores congruenciales y pruebas de aleatoriedad) y la metodología están en [`docs/documento_teorico.pdf`](docs/documento_teorico.pdf).
+La justificación, el marco teórico (cadenas de Markov, Monte Carlo, generadores congruenciales y pruebas de aleatoriedad) y la metodología están en [`docs/documento_teorico.md`](docs/documento_teorico.md).
 
 ## Estructura del repositorio
 
@@ -69,7 +69,7 @@ IPC_Portafolio/
 ├── ProyectoIPC.ipynb          # cuaderno principal
 ├── IPC_MEXICO.csv             # datos descargados (copia incluida)
 ├── docs/
-│   └── documento_teorico.pdf
+│   └── documento_teorico.md
 └── *.png                      # gráficas generadas al ejecutar el cuaderno
 ```
 
