@@ -2,9 +2,9 @@
 
 Modelo que clasifica los rendimientos diarios del IPC de la Bolsa Mexicana de Valores en tres estados (bajista, neutral y alcista), estima una cadena de Markov y usa simulación Monte Carlo, con un generador de números aleatorios implementado desde cero, para predecir el estado y el cierre del día siguiente.
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/[tu-usuario]/[tu-repositorio]/blob/main/ProyectoIPC.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AdairChavezServin/IPC_Portafolio/blob/main/ProyectoIPC.ipynb)
 
-> Proyecto 3 de 3 de mi portafolio de ciencia de datos.
+> Proyecto 3 de 3 de mi portafolio de cálculo actuarial.
 
 ## Resumen ejecutivo
 
@@ -63,7 +63,7 @@ La justificación, el marco teórico (cadenas de Markov, Monte Carlo, generadore
 ## Estructura del repositorio
 
 ```
-[tu-repositorio]/
+IPC_Portafolio/
 ├── README.md
 ├── requirements.txt
 ├── ProyectoIPC.ipynb          # cuaderno principal
@@ -77,7 +77,7 @@ Las gráficas que genera el cuaderno son: `rng_histograma.png`, `rng_dispersion_
 
 ## Requisitos
 
-- Python 3.10 o superior, o una cuenta de Google Colab.
+- Probado con Python 3.13.18 en Google Colab
 - Conexión a internet para descargar los datos de Yahoo Finance.
 - Librerías: `yfinance`, `pandas`, `numpy`, `matplotlib`, `scipy` (listadas en `requirements.txt`).
 
@@ -94,8 +94,8 @@ Las gráficas que genera el cuaderno son: `rng_histograma.png`, `rng_dispersion_
 1. Clona el repositorio:
 
    ```
-   git clone https://github.com/[tu-usuario]/[tu-repositorio].git
-   cd [tu-repositorio]
+   git clone https://github.com/AdairChavezServin/IPC_Portafolio.git
+   cd IPC_Portafolio
    ```
 
 2. Instala las dependencias:
